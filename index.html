@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" data-glaze="celadon">
+<head>
+<meta charset="utf-8">
+<title>泊盏 Bozhan 陶瓷</title>
+<meta name="claude:search" content="A bilingual Chinese and English online shop for Bozhan, an invented ceramics studio. Choose one of four glazes and the whole shop changes colour, then add cups, bowls, plates, jugs, jars and vases to a basket and place a test order. A concept ecommerce website by Tidewright.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- CONCEPT MARKER 1 of 3: keeps this invented shop out of search results -->
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A concept online shop for an invented ceramics studio, in Chinese and English.">
+<link rel="preload" href="assets/display-zh.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main"></a>
+<!-- CONCEPT MARKER 2 of 3 -->
+<p class="concept" data-t="concept">概念作品：泊盏是虚构的品牌，下单不会收款，也不会发货。</p>
+<header class="top">
+  <a class="logo" href="#shop" aria-label="泊盏 Bozhan"><b lang="zh-Hans">泊盏</b><span lang="en">Bozhan</span></a>
+  <div class="tools">
+    <button type="button" id="lang" class="tool">English</button>
+    <button type="button" id="cur" class="tool">¥</button>
+    <button type="button" id="open-basket" class="tool bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18l-2 11H5L3 9Z M8 9c0-7 8-7 8 0"/></svg><span id="bag-word"></span><b id="count">0</b></button>
+  </div>
+</header>
+<main id="main" tabindex="-1"><noscript><p class="wrap">这家演示商店需要 JavaScript。This demo shop needs JavaScript.</p></noscript></main>
+<footer>
+  <svg class="line" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V26C1130 40 1080 22 1010 28S900 50 830 38 720 20 640 30 520 54 440 40 330 18 250 30 110 52 0 32Z"/></svg>
+  <div class="wrap foot">
+    <p class="mark" lang="zh-Hans">泊盏</p>
+    <!-- CONCEPT MARKER 3 of 3 -->
+    <p data-t="credit"></p>
+    <button type="button" id="reset" class="plain"></button>
+  </div>
+</footer>
+<nav class="dock" id="dock"></nav>
+<dialog id="basket"></dialog>
+<div id="dip" aria-hidden="true"><svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 60H1200V26C1130 12 1080 34 1010 28S900 6 830 18 720 40 640 30 520 4 440 18 330 42 250 30 110 6 0 28Z"/></svg><i></i></div>
+<div id="toast" role="status"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
